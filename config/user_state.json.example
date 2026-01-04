@@ -1,0 +1,5 @@
+{
+    "admin1@test.com": "worker-1",
+    "admin2@test.com": "worker-2",
+    "editor1@test.com": "worker-3"
+}
